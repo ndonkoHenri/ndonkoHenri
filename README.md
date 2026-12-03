@@ -54,9 +54,9 @@
 ### :zap: Recent GitHub Activity :zap:
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#6856](https://github.com/flet-dev/flet/issues/6856) in [flet-dev/flet](https://github.com/flet-dev/flet)
-2. 💪 Opened PR [#7167](https://github.com/flet-dev/flet/pull/7167) in [flet-dev/flet](https://github.com/flet-dev/flet)
-3. 💪 Opened PR [#7166](https://github.com/flet-dev/flet/pull/7166) in [flet-dev/flet](https://github.com/flet-dev/flet)
-4. 🔓 Reopened issue [#7151](https://github.com/flet-dev/flet/issues/7151) in [flet-dev/flet](https://github.com/flet-dev/flet)
-5. 🔒 Closed issue [#7151](https://github.com/flet-dev/flet/issues/7151) in [flet-dev/flet](https://github.com/flet-dev/flet)
+1. 💪 Opened PR [#7175](https://github.com/flet-dev/flet/pull/7175) in [flet-dev/flet](https://github.com/flet-dev/flet)
+2. 💪 Opened PR [#7174](https://github.com/flet-dev/flet/pull/7174) in [flet-dev/flet](https://github.com/flet-dev/flet)
+3. 🔒 Closed issue [#61](https://github.com/abandoft/webview_all/issues/61) in [abandoft/webview_all](https://github.com/abandoft/webview_all)
+4. 🗣 Commented on [#61](https://github.com/abandoft/webview_all/issues/61#issuecomment-7363774526) in [abandoft/webview_all](https://github.com/abandoft/webview_all)
+5. 🔒 Closed issue [#60](https://github.com/abandoft/webview_all/issues/60) in [abandoft/webview_all](https://github.com/abandoft/webview_all)
 <!--END_SECTION:activity-->
