@@ -54,9 +54,9 @@
 ### :zap: Recent GitHub Activity :zap:
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#7175](https://github.com/flet-dev/flet/pull/7175) in [flet-dev/flet](https://github.com/flet-dev/flet)
-2. 💪 Opened PR [#7174](https://github.com/flet-dev/flet/pull/7174) in [flet-dev/flet](https://github.com/flet-dev/flet)
-3. 🔒 Closed issue [#61](https://github.com/abandoft/webview_all/issues/61) in [abandoft/webview_all](https://github.com/abandoft/webview_all)
-4. 🗣 Commented on [#61](https://github.com/abandoft/webview_all/issues/61#issuecomment-7363774526) in [abandoft/webview_all](https://github.com/abandoft/webview_all)
-5. 🔒 Closed issue [#60](https://github.com/abandoft/webview_all/issues/60) in [abandoft/webview_all](https://github.com/abandoft/webview_all)
+1. 🎉 Merged PR [#7167](https://github.com/flet-dev/flet/pull/7167) in [flet-dev/flet](https://github.com/flet-dev/flet)
+2. 🎉 Merged PR [#7178](https://github.com/flet-dev/flet/pull/7178) in [flet-dev/flet](https://github.com/flet-dev/flet)
+3. 🎉 Merged PR [#7173](https://github.com/flet-dev/flet/pull/7173) in [flet-dev/flet](https://github.com/flet-dev/flet)
+4. 🎉 Merged PR [#7175](https://github.com/flet-dev/flet/pull/7175) in [flet-dev/flet](https://github.com/flet-dev/flet)
+5. 🎉 Merged PR [#7180](https://github.com/flet-dev/flet/pull/7180) in [flet-dev/flet](https://github.com/flet-dev/flet)
 <!--END_SECTION:activity-->
