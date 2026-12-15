@@ -54,9 +54,9 @@
 ### :zap: Recent GitHub Activity :zap:
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#24](https://github.com/flet-dev/dart-bridge/pull/24) in [flet-dev/dart-bridge](https://github.com/flet-dev/dart-bridge)
-2. 🎉 Merged PR [#57](https://github.com/flet-dev/awesome-flet/pull/57) in [flet-dev/awesome-flet](https://github.com/flet-dev/awesome-flet)
-3. 🎉 Merged PR [#56](https://github.com/flet-dev/awesome-flet/pull/56) in [flet-dev/awesome-flet](https://github.com/flet-dev/awesome-flet)
-4. 💪 Opened PR [#57](https://github.com/flet-dev/awesome-flet/pull/57) in [flet-dev/awesome-flet](https://github.com/flet-dev/awesome-flet)
-5. 💪 Opened PR [#56](https://github.com/flet-dev/awesome-flet/pull/56) in [flet-dev/awesome-flet](https://github.com/flet-dev/awesome-flet)
+1. 💪 Opened PR [#7207](https://github.com/flet-dev/flet/pull/7207) in [flet-dev/flet](https://github.com/flet-dev/flet)
+2. 💪 Opened PR [#49](https://github.com/flet-dev/python-build/pull/49) in [flet-dev/python-build](https://github.com/flet-dev/python-build)
+3. 💪 Opened PR [#266](https://github.com/flet-dev/serious-python/pull/266) in [flet-dev/serious-python](https://github.com/flet-dev/serious-python)
+4. 💪 Opened PR [#24](https://github.com/flet-dev/dart-bridge/pull/24) in [flet-dev/dart-bridge](https://github.com/flet-dev/dart-bridge)
+5. 🎉 Merged PR [#57](https://github.com/flet-dev/awesome-flet/pull/57) in [flet-dev/awesome-flet](https://github.com/flet-dev/awesome-flet)
 <!--END_SECTION:activity-->
