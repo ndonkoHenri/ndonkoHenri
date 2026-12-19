@@ -54,9 +54,9 @@
 ### :zap: Recent GitHub Activity :zap:
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#7226](https://github.com/flet-dev/flet/pull/7226) in [flet-dev/flet](https://github.com/flet-dev/flet)
-2. 💪 Opened PR [#7225](https://github.com/flet-dev/flet/pull/7225) in [flet-dev/flet](https://github.com/flet-dev/flet)
-3. ℹ️ Labeled issue [#6964](https://github.com/flet-dev/flet/issues/6964) in [flet-dev/flet](https://github.com/flet-dev/flet)
-4. ℹ️ Assigned issue [#6964](https://github.com/flet-dev/flet/issues/6964) in [flet-dev/flet](https://github.com/flet-dev/flet)
-5. 🎉 Merged PR [#7222](https://github.com/flet-dev/flet/pull/7222) in [flet-dev/flet](https://github.com/flet-dev/flet)
+1. 💪 Opened PR [#7231](https://github.com/flet-dev/flet/pull/7231) in [flet-dev/flet](https://github.com/flet-dev/flet)
+2. 💪 Opened PR [#7230](https://github.com/flet-dev/flet/pull/7230) in [flet-dev/flet](https://github.com/flet-dev/flet)
+3. ℹ️ Assigned issue [#5640](https://github.com/flet-dev/flet/issues/5640) in [flet-dev/flet](https://github.com/flet-dev/flet)
+4. 💪 Opened PR [#7229](https://github.com/flet-dev/flet/pull/7229) in [flet-dev/flet](https://github.com/flet-dev/flet)
+5. 💪 Opened PR [#7228](https://github.com/flet-dev/flet/pull/7228) in [flet-dev/flet](https://github.com/flet-dev/flet)
 <!--END_SECTION:activity-->
