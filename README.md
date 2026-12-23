@@ -54,9 +54,9 @@
 ### :zap: Recent GitHub Activity :zap:
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7237](https://github.com/flet-dev/flet/pull/7237) in [flet-dev/flet](https://github.com/flet-dev/flet)
-2. 🎉 Merged PR [#7207](https://github.com/flet-dev/flet/pull/7207) in [flet-dev/flet](https://github.com/flet-dev/flet)
-3. 🗣 Commented on [#7207](https://github.com/flet-dev/flet/pull/7207#issuecomment-7983910070) in [flet-dev/flet](https://github.com/flet-dev/flet)
-4. 🎉 Merged PR [#7240](https://github.com/flet-dev/flet/pull/7240) in [flet-dev/flet](https://github.com/flet-dev/flet)
-5. 🎉 Merged PR [#266](https://github.com/flet-dev/serious-python/pull/266) in [flet-dev/serious-python](https://github.com/flet-dev/serious-python)
+1. 🎉 Merged PR [#7239](https://github.com/flet-dev/flet/pull/7239) in [flet-dev/flet](https://github.com/flet-dev/flet)
+2. 🎉 Merged PR [#7233](https://github.com/flet-dev/flet/pull/7233) in [flet-dev/flet](https://github.com/flet-dev/flet)
+3. 🎉 Merged PR [#7227](https://github.com/flet-dev/flet/pull/7227) in [flet-dev/flet](https://github.com/flet-dev/flet)
+4. 🎉 Merged PR [#7237](https://github.com/flet-dev/flet/pull/7237) in [flet-dev/flet](https://github.com/flet-dev/flet)
+5. 🎉 Merged PR [#7207](https://github.com/flet-dev/flet/pull/7207) in [flet-dev/flet](https://github.com/flet-dev/flet)
 <!--END_SECTION:activity-->
