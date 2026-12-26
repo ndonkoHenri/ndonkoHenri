@@ -54,9 +54,9 @@
 ### :zap: Recent GitHub Activity :zap:
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#7219](https://github.com/flet-dev/flet/issues/7219) in [flet-dev/flet](https://github.com/flet-dev/flet)
-2. 🗣 Commented on [#7219](https://github.com/flet-dev/flet/issues/7219#issuecomment-8080420014) in [flet-dev/flet](https://github.com/flet-dev/flet)
-3. 🔒 Closed issue [#7215](https://github.com/flet-dev/flet/issues/7215) in [flet-dev/flet](https://github.com/flet-dev/flet)
-4. 🗣 Commented on [#7215](https://github.com/flet-dev/flet/issues/7215#issuecomment-8080416033) in [flet-dev/flet](https://github.com/flet-dev/flet)
-5. 🔒 Closed issue [#7203](https://github.com/flet-dev/flet/issues/7203) in [flet-dev/flet](https://github.com/flet-dev/flet)
+1. 🔒 Closed issue [#5606](https://github.com/flet-dev/flet/issues/5606) in [flet-dev/flet](https://github.com/flet-dev/flet)
+2. 🗣 Commented on [#5606](https://github.com/flet-dev/flet/issues/5606#issuecomment-8081104963) in [flet-dev/flet](https://github.com/flet-dev/flet)
+3. 🗣 Commented on [#5709](https://github.com/flet-dev/flet/issues/5709#issuecomment-8081103928) in [flet-dev/flet](https://github.com/flet-dev/flet)
+4. 🔒 Closed issue [#5709](https://github.com/flet-dev/flet/issues/5709) in [flet-dev/flet](https://github.com/flet-dev/flet)
+5. 🗣 Commented on [#6029](https://github.com/flet-dev/flet/issues/6029#issuecomment-8081103309) in [flet-dev/flet](https://github.com/flet-dev/flet)
 <!--END_SECTION:activity-->
